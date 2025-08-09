@@ -1,0 +1,16 @@
+{
+  "files": [
+    "src/index.ts",
+    "package.json",
+    "tsconfig.json",
+    ".env.example",
+    "README.md",
+    "files/example.bin"
+  ],
+  "entry_point": "src/index.ts",
+  "dependencies": [
+    "package.json"
+  ],
+  "created_at": "2025-08-09T09:52:44.717335",
+  "updated_at": "2025-08-09T09:52:44.717343"
+}
